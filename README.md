@@ -1,4 +1,4 @@
-> **Archived.** This project is no longer maintained. No successor is designated.
+> **Archived.** This standalone repository is no longer maintained. The archived KEV extension and skill are preserved in [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools/tree/main/tools/pi-kevin) under `tools/pi-kevin/`.
 
 # pi-kevin
 
